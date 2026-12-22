@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sauces Doña Vero | Salsas maison | CovaLé, Lachute</title>
+<meta name="description" content="Les salsas maison Doña Vero de CovaLé, préparées à Lachute. Commandez en ligne : livraison locale ou ramassage.">
+<link rel="icon" type="image/png" href="images/covale-seul-complet.png">
+<link rel="preload" href="fonts/poppins-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+<script>try{if(sessionStorage.getItem('covale-transition')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('en-entree')}catch(e){}</script>
+</head>
+<body class="theme-sauces">
+
+<div class="bandeau">🚚 Livraison locale dans les Laurentides · Ramassage à Lachute</div>
+
+<header>
+  <div class="entete">
+    <a href="index.html" class="logo"><picture><source srcset="images/covale-seul-logo.webp" type="image/webp"><img src="images/covale-seul-logo.png" alt="CovaLé, accueil" width="162" height="56"></picture></a>
+    <nav class="raccourcis" aria-label="Pages du site">
+      <a href="index.html">Accueil</a>
+      <a href="sauces.html" aria-current="page">Sauces</a>
+      <a href="traiteur.html">Traiteur</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="heros">
+  <div class="formes" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="conteneur haut">
+    <div class="revele">
+      <p class="surtitre">Sauces Doña Vero · Salsas</p>
+      <h1>Nos sauces <em>maison</em>, pleines de caractère</h1>
+      <p class="intro">Préparées à Lachute selon les recettes de Veronica, avec des piments séchés et des ingrédients authentiques. Choisissez votre niveau de piquant!</p>
+      <div class="boutons"><a href="#produits" class="btn btn-plein">Voir les sauces ↓</a><a href="traiteur.html" class="btn btn-contour">Notre traiteur →</a></div>
+    </div>
+    <picture class="visuel revele"><source srcset="images/dona-vero-complet.webp" type="image/webp"><img src="images/dona-vero-complet.png" alt="Logo Sauces Doña Vero, Salsas" width="423" height="480"></picture>
+  </div>
+</section>
+
+<section id="produits">
+  <div class="conteneur">
+    <div class="entete-section revele">
+      <div><p class="surtitre">Boutique</p><h2>Les salsas Doña Vero</h2></div>
+      <p>Choisissez vos quantités, puis envoyez votre commande : nous vous confirmons le total et le moment de la livraison locale ou du ramassage à Lachute. Expédition par la poste au Québec : bientôt.</p>
+    </div>
+    <!-- Plus tard : paiement en ligne Square (API Checkout, un seul paiement pour plusieurs articles). -->
+    <div class="grille" id="panier">
+      <article class="produit revele">
+        <div class="photo" aria-hidden="true">🌶️</div>
+        <div class="corps">
+          <h3>Salsa Macha Morita</h3>
+          <p>Huile, piments morita séchés et ail : une texture croquante et un goût intense et fumé.</p>
+          <p class="prix">12,00 $ <small style="font-weight:400;color:var(--gris);font-size:.9rem">/ 230 g</small></p>
+          <label class="qte">Quantité <input type="number" name="Salsa Macha Morita (230 g)" min="0" max="50" value="0" form="commande" inputmode="numeric"></label>
+        </div>
+      </article>
+      <article class="produit revele">
+        <div class="photo" aria-hidden="true">🌶️</div>
+        <div class="corps">
+          <h3>Salsa Macha Pasilla</h3>
+          <p>Huile, piments pasilla séchés et ail : une texture croquante et un goût intense.</p>
+          <p class="prix">12,00 $ <small style="font-weight:400;color:var(--gris);font-size:.9rem">/ 230 g</small></p>
+          <label class="qte">Quantité <input type="number" name="Salsa Macha Pasilla (230 g)" min="0" max="50" value="0" form="commande" inputmode="numeric"></label>
+        </div>
+      </article>
+    </div>
+    <form id="commande" class="revele commande" data-envoi="courriel" data-sujet="Commande de sauces Doña Vero">
+      <h3>Envoyer ma commande</h3>
+      <div class="rangee">
+        <label>Nom complet<input type="text" name="Nom" required autocomplete="name"></label>
+        <label>Téléphone<input type="tel" name="Téléphone" required autocomplete="tel"></label>
+      </div>
+      <div class="rangee">
+        <label>Mode de remise<select name="Remise"><option>Livraison locale</option><option>Ramassage à Lachute</option></select></label>
+        <label>Ville<input type="text" name="Ville" autocomplete="address-level2"></label>
+      </div>
+      <label>Précisions (adresse de livraison, moment souhaité)<textarea name="Précisions" rows="2"></textarea></label>
+      <label class="consentement"><input type="checkbox" required> <span>J'accepte que CovaLé utilise ces renseignements uniquement pour répondre à ma demande, conformément à notre <a href="confidentialite.html">politique de confidentialité</a>.</span></label>
+      <button type="submit" class="btn btn-plein">Envoyer ma commande</button>
+      <p class="aide">Votre application de courriel s’ouvrira avec la commande déjà rédigée : il ne restera qu’à l’envoyer. Aucun paiement en ligne : vous payez à la livraison ou au ramassage. Vous pouvez aussi nous appeler au <a href="tel:+15147754876">514 775-4876</a>.</p>
+    </form>
+    <p class="note">Prix en dollars canadiens, taxes en sus s’il y a lieu.</p>
+  </div>
+</section>
+
+<svg class="vague" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,55 C120,55 160,15 240,15 C320,15 340,65 420,65 C520,65 540,0 620,0 C700,0 720,55 820,55 C920,55 940,8 1020,8 C1100,8 1120,65 1220,65 C1320,65 1360,28 1440,28 L1440,80 L0,80 Z"/></svg>
+<section class="bande">
+  <div class="conteneur entete-section revele" style="margin-bottom:0">
+    <div><h2>Envie de goûter nos salsas en repas?</h2></div>
+    <div><p style="padding-top:10px">Nos sauces accompagnent chaque taquiza de notre traiteur Chez Tinga.</p><a href="traiteur.html" class="btn btn-gris" style="margin-top:14px">Découvrir le traiteur →</a></div>
+  </div>
+</section>
+<svg class="vague" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,25 C120,25 160,65 240,65 C320,65 340,15 420,15 C520,15 540,80 620,80 C700,80 720,25 820,25 C920,25 940,72 1020,72 C1100,72 1120,15 1220,15 C1320,15 1360,52 1440,52 L1440,0 L0,0 Z"/></svg>
+</main>
+
+<footer id="contact">
+  <div class="conteneur pied">
+    <div>
+      <h3>Nos pages</h3>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sauces.html">Sauces Doña Vero</a></li>
+        <li><a href="traiteur.html">Traiteur Chez Tinga</a></li>
+      </ul>
+    </div>
+    <div class="centre">
+      <picture><source srcset="images/covale-seul-logo.webp" type="image/webp"><img src="images/covale-seul-logo.png" alt="CovaLé" width="200" height="69" loading="lazy"></picture>
+      <div class="reseaux">
+        <a href="https://www.instagram.com/covale_marche_latino" aria-label="Instagram" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg></a>
+        <a href="https://www.tiktok.com/@covale_marche_latino" aria-label="TikTok" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 01-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 11-2-2.7V9.5a6.3 6.3 0 105.4 6.2V8.8a8.2 8.2 0 004.8 1.5V6.9a4.9 4.9 0 01-1-.2z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h3>Nous joindre</h3>
+      <ul>
+        <li><a href="mailto:info@covale.ca">info@covale.ca</a></li>
+        <li><a href="tel:+15147754876">514 775-4876</a> · <a href="tel:+14388867120">438 886-7120</a></li>
+        <li>3A, rue Ouimet, Lachute (Québec) J8H 0S6</li>
+      </ul>
+    </div>
+  </div>
+  <p class="legal">© 2026 CovaLé · Lachute (Québec) · <a href="confidentialite.html">Politique de confidentialité</a></p>
+</footer>
+
+<nav class="barre-mobile" aria-label="Raccourcis rapides">
+  <a href="tel:+15147754876"><span>📞</span>Appeler</a>
+  <a href="index.html"><span>🏠</span>Accueil</a>
+  <a href="sauces.html" aria-current="page"><span>🌶️</span>Sauces</a>
+  <a href="traiteur.html"><span>🌮</span>Traiteur</a>
+</nav>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
